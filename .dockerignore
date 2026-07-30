@@ -1,0 +1,65 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node
+node_modules
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Docker
+.docker
+Dockerfile
+
+# Shell scripts: build/run helpers aren't needed in the image, but the
+# entrypoint and smoke test are baked in via COPY, so keep those two.
+*.sh
+!entrypoint.sh
+!smoke-test.sh
+
+# Documentation
+README.md
+LICENSE
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+# --- Secrets / local env ---
+# Ignore the live .env (may hold machine-specific config or secrets)...
+.env
+.env.local
+.env.*.local
+# ...but keep the committed template.
+!.env.example
+
+# --- Claude Code container state ---
+# run.sh persists all login/auth/history/settings here (created in the mounted
+# parent dir, but ignored defensively so it's never committed).
+.claude-container/
+.claude/settings.local.json
+
+# --- Logs ---
+*.log
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
